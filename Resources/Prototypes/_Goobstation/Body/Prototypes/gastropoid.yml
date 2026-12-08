@@ -1,0 +1,69 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: body
+  id: Gastropoid
+  name: Gastropoid
+  root: chest
+  slots:
+    head:
+      part: HeadGastropoid
+      connections:
+      - chest
+      organs:
+        brain: OrganHumanBrain
+        eyes: OrganHumanEyes
+    chest:
+      part: ChestGastropoid
+      connections:
+      - groin
+      - right arm
+      - left arm
+      - head
+      organs:
+        heart: OrganAnimalHeart
+        lungs: OrganHumanLungs
+    groin:
+      part: GroinGastropoid
+      connections:
+      - left leg
+      - right leg
+      organs:
+        stomach: OrganAnimalStomach
+        liver: OrganAnimalLiver
+        kidneys: OrganHumanKidneys
+    left leg:
+      part: LeftLegGastropoid
+      connections:
+      - left foot
+      - groin
+    right leg:
+      part: RightLegGastropoid
+      connections:
+      - right foot
+      - groin
+    left foot:
+      part: LeftFootGastropoid
+      connections:
+      - left leg
+    right foot:
+      part: RightFootGastropoid
+      connections:
+      - right leg
+    right arm:
+      part: RightArmGastropoid
+      connections:
+      - right hand
+      - chest
+    left arm:
+      part: LeftArmGastropoid
+      connections:
+      - left hand
+      - chest
+    right hand:
+      part: RightHandGastropoid
+      connections:
+      - right arm
+    left hand:
+      part: LeftHandGastropoid
+      connections:
+      - left arm

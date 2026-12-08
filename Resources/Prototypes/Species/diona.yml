@@ -42,10 +42,10 @@
   onlyWhitelisted: true
   points:
     Head:
-      points: 4
+      points: 8
       required: false
     HeadTop:
-      points: 4
+      points: 8
       required: false
     HeadSide:
       points: 4 # Goob

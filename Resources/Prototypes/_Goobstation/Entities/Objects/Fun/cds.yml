@@ -148,6 +148,28 @@
 
 - type: entity
   parent: CdDiskWeird
+  name: cd disk (MCSPNNNNNNNNNNNNNNNNRRNNNNNNN)
+  description: A cd disk from a bygone era that smells distinctly of shrooms and an indescribable metal.
+  id: CdDiskJoel
+  abstract: false
+  components:
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/misc/minecraft_regret.ogg
+
+- type: entity
+  parent: CdDiskWeird
+  name: cd disk (arnold's pizza)
+  description: A vintage cd disk that seems to have been through a lot, likely destroyed quality-wise.
+  id: CdDiskArnoldsOld
+  abstract: false
+  components:
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/misc/arnoldsvintage.ogg
+
+- type: entity
+  parent: CdDiskWeird
   name: cd disk (commander announcement)
   id: CdDiskCommanderAnnouncement
   components:

@@ -85,6 +85,12 @@
   offset: 0, 0.125
 
 - type: typingIndicator
+  id: Gastropoid
+  typingState: moth0
+  idleState: moth3
+  offset: 0, 0.125
+
+- type: typingIndicator
   id: regal
   typingState: regal0
   idleState: regal3

@@ -10,7 +10,7 @@ namespace Content.Shared._Afterlight.Silicons.Synths.Battery;
 public sealed partial class SynthBatteryComponent : Component
 {
     [DataField]
-    public float DrawRate = 0.4f;
+    public float DrawRate = 0.2f;
 
     [DataField]
     public float NutrimentChargeMultiplier = 2.4f;
