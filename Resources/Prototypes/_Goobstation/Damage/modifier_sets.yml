@@ -53,6 +53,18 @@
   ignoreArmorPierceFlags: All
 
 - type: damageModifierSet
+  id: Gastropoid
+  coefficients:
+    Blunt: 0.7
+    Slash: 0.9
+    Piercing: 0.9
+    Cold: 0.9  # lightly insulated
+    Heat: 1.2  # cant take the heat
+    Poison: 1.2
+    Cellular: 1
+  ignoreArmorPierceFlags: All
+
+- type: damageModifierSet
   id: FireShark
   coefficients:
     Heat: 0.25

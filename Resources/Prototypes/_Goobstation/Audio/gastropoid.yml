@@ -1,0 +1,18 @@
+- type: soundCollection
+  id: UnisexSnail
+  files:
+  - /Audio/_Goobstation/Voice/Gastropoid/snail.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_ask.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_exclaim.ogg
+
+- type: soundCollection
+  id: GastropoidBodyEmotes
+  files:
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_cough.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_cry.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_deathgasp.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_gasp.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_laugh.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_scream.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_sigh.ogg
+  - /Audio/_Goobstation/Voice/Gastropoid/snail_yawn.ogg

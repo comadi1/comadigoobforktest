@@ -1,0 +1,195 @@
+- type: entity
+  name: Urist McSnail
+  parent: BaseMobSpeciesOrganic
+  id: AppearanceGastropoid
+  components:
+  - type: Sprite
+  - type: HumanoidAppearance
+    species: Gastropoid
+  - type: Inventory
+    speciesId: Gastropoid
+    templateId: Gastropoid
+    displacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: jumpsuit
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: outerClothing
+      head:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: head
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: feet
+      eyes:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: eyes
+      back:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: back
+      neck:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: neck
+      mask:
+        sizeMaps:
+          32:
+            sprite: _Goobstation/Mobs/Species/Gastropoid/displacement.rsi
+            state: mask
+
+- type: entity
+  parent: AppearanceGastropoid
+  id: MobGastropoid
+  name: Urist McSnail
+  components:
+  - type: Hunger
+  - type: Thirst
+  - type: Sprite
+  - type: HumanoidAppearance
+    species: Gastropoid
+  - type: Body
+    prototype: Gastropoid
+    requiredLegs: 0
+  - type: Butcherable
+    spawned:
+    - id: FoodMeat
+      amount: 5
+  - type: LanguageKnowledge # Einstein Engines - Languages
+    speaks:
+    - TauCetiBasic
+    understands:
+    - TauCetiBasic
+  - type: TemperatureDamage
+    heatDamageThreshold: 380
+    coldDamageThreshold: 285
+    coldDamage:
+      types:
+        Cold : 0.5 
+    heatDamage:
+      types:
+        Heat : 1.5 
+  - type: Temperature
+    specificHeat: 2500 
+  - type: TemperatureSpeed
+    thresholds:
+      293: 1.0
+      280: 1.0
+      260: 1.0
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: CopperBlood
+        Quantity: 600
+  - type: Tag
+    tags:
+      - DoorBumpOpener
+      - CanPilot
+      - FootstepSound
+      - AnomalyHost
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 300 
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: FootstepModifier
+    footstepSoundCollection:
+      path: /Audio/_Goobstation/Effects/Footsteps/snailstep.ogg
+  - type: Speech
+    speechSounds: UnisexSnail
+  - type: Vocal
+    sounds:
+      Male: GastropoidBodyEmotes
+      Female: GastropoidBodyEmotes
+      Unsexed: GastropoidBodyEmotes
+  - type: BodyEmotes
+    soundsId: GastropoidBodyEmotes
+  - type: GastropoidAccent
+  - type: Reactive
+    groups:
+      Flammable: [ Touch ]
+      Extinguish: [ Touch ]
+      Acidic: [ Touch, Ingestion, Eyes ]
+    reactions:
+    - reagents: [Water, SpaceCleaner]
+      methods: [Touch]
+      effects:
+      - !type:WashCreamPie
+    # chem irritation
+    - reagents: [ Diphenhydramine, Lipozine, Oculine, Fresium, Hotsauce, Bleach ] 
+      methods: [ Touch, Eyes ]
+      effects:
+      - !type:HealthChange
+        scaling: true
+        damage:
+          types:
+            Heat: 0.4
+            Poison: 0.1
+      - !type:PopupMessage
+        type: Local
+        visualType: Large
+        messages: [ "snail-chem-irritation-popup" ]
+        probability: 0.66
+    # salt reaction
+    - reagents: [ TableSalt, Saline, SodiumCarbonate, Posca ]
+      methods: [ Touch, Ingestion, Injection, Eyes ]
+      effects:
+      - !type:HealthChange
+        scaling: true
+        damage:
+          types:
+            Heat: 4.0
+            Poison: 2.0
+      - !type:PopupMessage
+        type: Local
+        visualType: Large
+        messages: [ "snail-hurt-by-salt-popup" ]
+        probability: 0.66
+    # pest killer reaction
+    - reagents: [ PestKiller, Diethylamine ]
+      methods: [ Touch, Ingestion, Injection, Eyes ]
+      effects:
+      - !type:HealthChange
+        scaling: true
+        damage:
+          types:
+            Heat: 2.0
+            Poison: 8.0
+            Cellular: 0.5
+      - !type:PopupMessage
+        type: Local
+        visualType: Large
+        messages: [ "snail-hurt-by-pestkiller-popup" ]
+        probability: 0.66
+  - type: MovementSpeedModifier
+    baseSprintSpeed: 2.3
+    baseWalkSpeed: 1.25
+  - type: NoSlip
+  - type: SolutionContact
+  - type: Magboots
+  - type: Damageable
+    damageModifierSet: Gastropoid
+  - type: TypingIndicator
+    proto: Gastropoid
+  - type: GastropoidTrail
+    action: ActionGastropoidTrail

@@ -1,0 +1,12 @@
+﻿names-gastropoid-last-dataset-1 = Acmaea
+names-gastropoid-last-dataset-2 = Cochleus
+names-gastropoid-last-dataset-3 = Conchins
+names-gastropoid-last-dataset-4 = Cowrie
+names-gastropoid-last-dataset-5 = Glossa
+names-gastropoid-last-dataset-6 = Lottii
+names-gastropoid-last-dataset-7 = Mol
+names-gastropoid-last-dataset-8 = Natici
+names-gastropoid-last-dataset-9 = Neolep
+names-gastropoid-last-dataset-10 = Periwinkle
+names-gastropoid-last-dataset-11 = Whelk
+names-gastropoid-last-dataset-12 = Zonata

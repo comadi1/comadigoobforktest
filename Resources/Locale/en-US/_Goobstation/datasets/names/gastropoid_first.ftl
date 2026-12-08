@@ -1,0 +1,14 @@
+﻿names-gastropoid-first-dataset-1 = Angugna
+names-gastropoid-first-dataset-2 = Esse
+names-gastropoid-first-dataset-3 = Heliileh
+names-gastropoid-first-dataset-4 = Iyayi
+names-gastropoid-first-dataset-5 = Keek
+names-gastropoid-first-dataset-6 = Littil
+names-gastropoid-first-dataset-7 = Minim
+names-gastropoid-first-dataset-8 = Murdrum
+names-gastropoid-first-dataset-9 = Nerriren
+names-gastropoid-first-dataset-10 = Neven
+names-gastropoid-first-dataset-11 = Otto
+names-gastropoid-first-dataset-12 = Podadop
+names-gastropoid-first-dataset-13 = Solos
+names-gastropoid-first-dataset-14 = Vyv
