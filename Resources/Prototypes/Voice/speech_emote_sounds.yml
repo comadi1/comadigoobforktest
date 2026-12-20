@@ -397,27 +397,27 @@
     Laugh:
       path: /Audio/_Goobstation/Voice/Gastropoid/snail_laugh.ogg
     Sneeze:
-      path: MaleSneezes
+      collection: MaleSneezes
     Cough:
       path: /Audio/_Goobstation/Voice/Gastropoid/snail_cough.ogg
     Yawn:
       path: /Audio/_Goobstation/Voice/Gastropoid/snail_yawn.ogg
     Snore:
-      path: Snores
+      collection: Snores
     Sigh:
       path: /Audio/_Goobstation/Voice/Gastropoid/snail_sigh.ogg
     Crying:
       path: /Audio/_Goobstation/Voice/Gastropoid/snail_cry.ogg
     Whistle:
-      path: Whistles
+      collection: Whistles
     Belch: # Frontier
-      path: Belch # Frontier
+      collection: Belch # Frontier
     Gasp:
       path: /Audio/_Goobstation/Voice/Gastropoid/snail_gasp.ogg
     DefaultDeathgasp:
-      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_deathgasp.ogg
+      path: /Audio/_Goobstation/Voice/Gastropoid/snail_deathgasp.ogg
     Gulp: # Goob
-      path: /Audio/_Goobstation/Voice/Human/gulp.ogg
+      path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
     Hum: # Goob
