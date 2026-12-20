@@ -216,21 +216,6 @@
   condition: !type:EarlyDeathCondition
 
 - type: achievement
-  id: EasyPrey
-  name: achievement-easy-prey-name
-  description: achievement-easy-prey-desc
-  category: Survival
-  icon: { entity: LeftArmHuman }
-  hidden: true
-  condition: !type:CausedMobStateCondition
-    requirements:
-    - !type:NoLimbsCondition
-    targetRequirements:
-    - !type:HasComponentCondition
-      components:
-      - type: HumanoidAppearance
-
-- type: achievement
   id: Dormammu
   name: achievement-dormammu-name
   description: achievement-dormammu-desc

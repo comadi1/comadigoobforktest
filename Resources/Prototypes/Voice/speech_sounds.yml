@@ -188,3 +188,12 @@
     path: /Audio/Animals/wawa_question.ogg
   exclaimSound:
     path: /Audio/Animals/wawa_exclaim.ogg
+
+- type: speechSounds
+  id: UnisexSnail2
+  saySound:
+    path: /Audio/_Goobstation/Voice/Gastropoid/snail.ogg
+  askSound:
+    path: /Audio/_Goobstation/Voice/Gastropoid/snail_ask.ogg
+  exclaimSound:
+    path: /Audio/_Goobstation/Voice/Gastropoid/snail_exclaim.ogg

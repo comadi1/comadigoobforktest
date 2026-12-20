@@ -46,15 +46,6 @@
     state: stripes
 
 - type: marking
-  id: GastropoidVertStripes
-  bodyPart: Chest
-  markingCategory: Chest
-  speciesRestriction: [ Gastropoid ]
-  sprites:
-  - sprite: _Goobstation/Mobs/Customization/Gastropoid/chest.rsi
-    state: vert_stripes
-
-- type: marking
   id: GastropoidFreckledBody
   bodyPart: Chest
   markingCategory: Chest
@@ -831,8 +822,6 @@
     state: prostheticmulticolor1
   - sprite: _Goobstation/Mobs/Customization/Gastropoid/tail.rsi
     state: prostheticmulticolor2
-  - sprite: _Goobstation/Mobs/Customization/Gastropoid/tail.rsi
-    state: prostheticmulticolor3
 
 - type: marking
   id: SmallFlowers

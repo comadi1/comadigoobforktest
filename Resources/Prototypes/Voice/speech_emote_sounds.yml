@@ -717,6 +717,44 @@
       collection: Belch # Frontier
 
 - type: emoteSounds
+  id: UnisexSnail
+  params:
+    variation: 0.125
+  sounds:
+    Scream:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_scream.ogg
+    Laugh:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_laugh.ogg
+    Sneeze:
+      collection: MaleSneezes
+    Cough:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_cough.ogg
+    Yawn:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_yawn.ogg
+    Snore:
+      collection: Snores
+    Sigh:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_sigh.ogg
+    Crying:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_cry.ogg
+    Whistle:
+      collection: Whistles
+    Belch: # Frontier
+      collection: Belch # Frontier
+    Gasp:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_gasp.ogg
+    DefaultDeathgasp:
+      collection: /Audio/_Goobstation/Voice/Gastropoid/snail_deathgasp.ogg
+    Gulp: # Goob
+      path: /Audio/_Goobstation/Voice/Human/gulp.ogg
+    Surprised: # Goob
+      path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
+
+- type: emoteSounds
   id: MaleMoth
   params:
     variation: 0.125
