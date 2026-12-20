@@ -119,11 +119,11 @@
     speechSounds: UnisexSnail
   - type: Vocal
     sounds:
-      Male: GastropoidBodyEmotes
-      Female: GastropoidBodyEmotes
-      Unsexed: GastropoidBodyEmotes
+      Male: UnisexSnail
+      Female: UnisexSnail
+      Unsexed: UnisexSnail
   - type: BodyEmotes
-    soundsId: GastropoidBodyEmotes
+    soundsId: GeneralBodyEmotes
   - type: GastropoidAccent
   - type: Reactive
     groups:

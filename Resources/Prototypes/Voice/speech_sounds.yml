@@ -190,7 +190,7 @@
     path: /Audio/Animals/wawa_exclaim.ogg
 
 - type: speechSounds
-  id: UnisexSnail2
+  id: UnisexSnail
   saySound:
     path: /Audio/_Goobstation/Voice/Gastropoid/snail.ogg
   askSound:
