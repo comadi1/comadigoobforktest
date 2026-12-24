@@ -14,3 +14,5 @@ job-supervisor-syndicate = The Spinward Syndicate
 job-supervisors-credits = The Highest Bidders
 
 job-supervisors-syndicate = the Syndicate
+
+job-supervisors-future = everyone before, after, and present, including yourself.

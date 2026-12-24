@@ -8,7 +8,7 @@
 # Dignitary
 
 job-description-bso = Act as a bodyguard and advisor for Command and CentCom VIPs.
-job-description-ntr = Represent NT, Send reports back to them on the station's situation, Inform the heads of anything CentCom orders them to do.
+job-description-ntr = Represent NT, Send reports back to them on the station's situation, Inform the heads of anything CentComm orders them to do.
 
 # Navy
 
@@ -41,3 +41,6 @@ job-description-radiohost = Host the stations local radio station, play vinyls, 
 
 # Viro
 job-description-virologist = Study spreading viruses, produce cures for ailing crewmembers, experiment in creating beneficial viruses. Make sure pandemics don't spread.
+
+# Future
+job-description-future = Capture and destroy or fix anomalies in the timeline, extremely malicious things, or extremely incompetent things of history. Maintain that the timeline remains intact at all costs. These are YOUR goals.

@@ -7,7 +7,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-job-name-futureagent = Future Agent
+job-name-futureagent = Chrono Legionnaire
 job-name-salvagediver = Salvage Diver
 job-name-ntr = Nanotrasen Representative
 job-name-bs = Blueshield
