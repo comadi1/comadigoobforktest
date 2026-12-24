@@ -4,7 +4,6 @@
   id: FutureAgent
   name: job-name-futureagent
   description: job-description-future
-  playTimeTracker: JobFutureAgent
   setPreference: false
   startingGear: FutureAgentGear
   supervisors: job-supervisors-future
