@@ -1,0 +1,46 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Gastropoid
+
+  <Box>
+    <GuideEntityEmbed Entity="MobGastropoid" Caption=""/>
+  </Box>
+
+  Gastropoids are gastropod-like humanoids, sporting a unique tail (foot) and a shell or mantle.
+
+  ## Unique Abilities
+
+  ### Slimy
+  <Box>
+    <GuideEntityEmbed Entity="PuddleSpaceLube" Caption=""/>
+  </Box>
+  
+  - They seem to have the ability to leave disgusting trails of slime on the floor at will, which can be a nightmare for janitors and players without no-slips.
+
+  ## Diet
+
+  Gastropoids have no discernible changes to their diets when compared to humans, though they do usually prefer herbivorous diets (Diona be wary!)
+
+  ## Benefits
+
+  - Their bodies prove to be ample punching bags. They take [color=#1e90ff]30% less Blunt damage.[/color]
+  - Their slimy, thick flesh prevents some slashes and punctures from lacerating. They take [color=#1e90ff]10% less Slash and Piercing damage.[/color]
+  - Their mucus provides some insulation. They take [color=#1e90ff]10% less Cold damage.[/color]
+  - Their mantle or shell allows them to mount [color=yellow]two backpacks[/color] upon themselves, and they have [color=yellow]two suit storage slots.[/color]
+  - Their slimy tail keeps them grappled to the floor at all times. [color=yellow]They cannot slip and are not affected by zero gravity.[/color]
+
+  ## Drawbacks
+
+  - Their mucus membrane is water-based, and it dessicates quickly. They take [color=#ffa500]20% more Heat damage.[color=#ffa500]
+  - Their mucus is chemically sensitive, and they are not well-equipped to resist poisoning. They take [color=#ffa500]20% more Poison damage.[color=#ffa500]
+  - Due to having a water-based mucus membrane, exposure to salt-based chemicals like Table Salt, Posca, Saline, and Sodium Carbonate [color=#ffa500]burn and lightly poison[/color] them.
+  - Pestkillers and Diethylamine are detrimental to their health, and they suffer [color=#ffa500]horrific poison, mild burn, and light cellular damage[/color] when exposed to them.
+  - Their mucus membrane is sensitive to other chemicals like Diphenhydramine, Lipozine, Oculine, Fresium, Hotsauce, and Bleach; all of which cause them [color=#ffa500]very slight burn and poison damage[/color] upon exposure. [color=yellow](For balancing reasons, they are not affected by these chems when ingesting or being injected with them.)[/color]
+  - Due to being a gastropod, they do not have traditional legs or feet and [color=#ec3a3a]do not have a feet slot.[/color] [color=yellow](They can be amputated, but nothing changes.)[/color]
+  - They are sluggish when walking and slow when running.
+  - Their mucus membrane and thickness makes them remarkably heavy, and they are harder to pull.
+
+</Document>

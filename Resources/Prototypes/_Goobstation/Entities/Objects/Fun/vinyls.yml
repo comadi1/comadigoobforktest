@@ -1154,6 +1154,1038 @@
     sprite: _Goobstation/Objects/Misc/RadioStation/vinyls.rsi
     state: broken-vinyl-disk
 
+- type: entity
+  name: "vinyl disk: pitta time"
+  id: VinylDiskPezza
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/ITS_PIZZA.ogg
+
+- type: entity
+  name: "vinyl disk: pitta time (rel no fake)"
+  id: VinylDiskPitta
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/its_pitta.ogg
+
+- type: entity
+  name: "vinyl disk: yea, verily (crazed pianist)"
+  id: VinylDiskShitVerity
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/its_verity_midi.ogg
+
+- type: entity
+  name: "vinyl disk: dire straits (suzerains of wing)"
+  id: VinylDiskDire
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/dire_straits.ogg
+
+- type: entity
+  name: "vinyl disk: drug-core (wheely man)"
+  id: VinylDiskCharlemagne
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/kid_charlemagne.ogg
+
+- type: entity
+  name: "vinyl disk: hank of the hill (nanoway)"
+  id: VinylDiskAmerica
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/america_venture_highway.ogg
+
+- type: entity
+  name: "vinyl disk: ballad of ozzietron (wheely man)"
+  id: VinylDiskOzzie
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/nineteen_steely_dan.ogg
+
+- type: entity
+  name: "vinyl disk: peg (wheely man)"
+  id: VinylDiskPeg
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/peg_steely_dan.ogg
+
+- type: entity
+  name: "vinyl disk: only a clown would state that (wheely man)"
+  id: VinylDiskFoolSay
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/clown_statement.ogg
+
+- type: entity
+  name: "vinyl disk: ultimatum (instrumental)"
+  id: VinylDiskUltimatum
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/ultimatum.ogg
+
+- type: entity
+  name: "vinyl disk: ultimatum"
+  id: VinylDiskUltimatumLyrics
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/ultimatum_lyrical.ogg
+
+- type: entity
+  name: "vinyl disk: assistant's ultimatum"
+  id: VinylDiskAssistUltimatum
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/assistant_ultimatum.ogg
+
+- type: entity
+  name: "vinyl disk: electric station (future kino)"
+  id: VinylDiskElecTrain
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/electric_station.ogg
+
+- type: entity
+  name: "vinyl disk: not jestable"
+  id: VinylDiskNotFunny
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/not_funny.ogg
+
+- type: entity
+  name: "vinyl disk: not a revolutionary"
+  id: VinylDiskNotRevol
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/not_a_communist.ogg
+
+- type: entity
+  name: "vinyl disk: carl facts"
+  id: VinylDiskCarlFacts
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/carl_facts.ogg
+
+- type: entity
+  name: "vinyl disk: gay carp"
+  id: VinylDiskCarp
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: earth-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/gay_carp.ogg
+
+- type: entity
+  name: "vinyl disk: glorious morning"
+  id: VinylMorning
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: earth-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/glorious_morning.ogg
+
+- type: entity
+  name: "vinyl disk: still alive (ellen)"
+  id: VinylStillAliveEllen
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: earth-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/StillAliveEllen.ogg
+
+- type: entity
+  name: "vinyl disk: still alive (john)"
+  id: VinylStillAliveJohn
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: earth-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/StillAlive.ogg
+
+- type: entity
+  name: "vinyl disk: Want you gone (ellen)"
+  id: VinylGoneEllen
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: earth-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/WantYouGoneEllen.ogg
+
+- type: entity
+  name: "vinyl disk: mindways"
+  id: VinylMindways
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/mindways.ogg
+
+- type: entity
+  name: "vinyl disk: mindways (vid)"
+  id: VinylMindwaysVid
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/mindwaysvid.ogg
+
+- type: entity
+  name: "vinyl disk: mindways (mid)"
+  id: VinylMindwaysMid
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/mindwaysmidi.ogg
+
+- type: entity
+  name: "vinyl disk: pdagraph (timmy frankfurt)"
+  id: VinylDefLep
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/DefLeppardPhotograph.ogg
+
+- type: entity
+  name: "vinyl disk: who they are (ham)"
+  id: VinylHammy
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/who_i_am.ogg
+
+- type: entity
+  name: "vinyl disk: the elden grizz"
+  id: VinylPrimusGrizz
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/the_old_grizz.ogg
+
+- type: entity
+  name: "vinyl disk: going down the station"
+  id: VinylGoingStation
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/going_station.ogg
+
+- type: entity
+  name: "vinyl disk: moonlight sonata"
+  id: VinylMoonSonat
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/moonlight_sonata.ogg
+
+- type: entity
+  name: "vinyl disk: für elise"
+  id: VinylFurEliseM
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/fur_elise.ogg
+
+- type: entity
+  name: "vinyl disk: come, sweet death"
+  id: VinylKommSusser
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/komm_susser_tod.ogg
+
+- type: entity
+  name: "vinyl disk: we've got antags"
+  id: VinylGotHostiles
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/we_got_hostiles.ogg
+
+- type: entity
+  name: "vinyl disk: we've got antags (remix)"
+  id: VinylGotHostilesRemix
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/we_got_hostiles_remix.ogg
+
+- type: entity
+  name: "vinyl disk: forget about captain"
+  id: VinylForgetFreeman
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/forget_freeman.ogg
+
+- type: entity
+  name: "vinyl disk: forget about captain (remix)"
+  id: VinylForgetFreemanRemix
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/forget_freeman_remix.ogg
+
+- type: entity
+  name: "vinyl disk: amber sight"
+  id: VinylAmberEyes
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/amber_eyes.ogg
+
+- type: entity
+  name: "vinyl disk: larping the maints"
+  id: VinylLarpRoom
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/room_larp.ogg
+
+- type: entity
+  name: "vinyl disk: looping the maints"
+  id: VinylLoopRoom
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: yellow-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/room_loop.ogg
+
+- type: entity
+  name: "vinyl disk: main penis"
+  id: VinylMainPenis
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/main_penis.ogg
+
+- type: entity
+  name: "vinyl disk: main larp"
+  id: VinylMainLarp
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/main_larp.ogg
+
+- type: entity
+  name: "vinyl disk: jet bird"
+  id: VinylCatchMe
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/catch_me.ogg
+
+- type: entity
+  name: "vinyl disk: absolute dream (remix)"
+  id: VinylDreamAbsol
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: earth-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/dream_absolute.ogg
+
+- type: entity
+  name: "vinyl disk: nanotrasen idiot (blue day)"
+  id: VinylNanoIdiot
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/american_idiot.ogg
+
+- type: entity
+  name: "vinyl disk: eventide"
+  id: VinylEventide
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/eventide.ogg
+
+- type: entity
+  name: "vinyl disk: who could it be"
+  id: VinylWhoCould
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/whocould.ogg
+
+- type: entity
+  name: "vinyl disk: land under"
+  id: VinylLandUnder
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/landunder.ogg
+
+- type: entity
+  name: "vinyl disk: hero"
+  id: VinylMyHero
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/myhero.ogg
+
+- type: entity
+  name: "vinyl disk: everlong"
+  id: VinylEverlong
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/everlong.ogg
+
+- type: entity
+  name: "vinyl disk: defibrillator"
+  id: VinylKickstart
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/heartstart.ogg
+
+- type: entity
+  name: "vinyl disk: free vox"
+  id: VinylFreeBird
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/freebird.ogg
+
+- type: entity
+  name: "vinyl disk: flesh world"
+  id: VinylFLESHWORLD
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/flesh_world.ogg
+
+- type: entity
+  name: "vinyl disk: dark enough"
+  id: VinylDARKENOUGH
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/RadioStation/music/goonstation/dark_enough.ogg
+
+- type: entity
+  name: "vinyl disk: alien syndiecat"
+  id: VinylAlienSyndie
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/aliensyndicate.ogg
+
+- type: entity
+  name: "vinyl disk: alien syndiecat (remix)"
+  id: VinylAlienSyndieRemix
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/aliensyndicateremix.ogg
+
+- type: entity
+  name: "vinyl disk: all disorganized chaos"
+  id: VinylSystematicChaos
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/allsystematicchaos.ogg
+
+- type: entity
+  name: "vinyl disk: now we SPRINT!"
+  id: VinylAndNowWeRun
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/andnowwerun.ogg
+
+- type: entity
+  name: "vinyl disk: ballad for space whales"
+  id: VinylBalladForWhales
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/balladforwhales.ogg
+
+- type: entity
+  name: "vinyl disk: break 2090"
+  id: VinylBreach2015
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/breach2015.ogg
+
+- type: entity
+  name: "vinyl disk: immaculate escape"
+  id: VinylCleanGetaway
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/cleangetaway.ogg
+
+- type: entity
+  name: "vinyl disk: tide wave 2090"
+  id: VinylCrimeWave2015
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/crimewave2015.ogg
+
+- type: entity
+  name: "vinyl disk: alien broadcast"
+  id: VinylExtraBroadcast
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/extraterrestialbroadcast.ogg
+
+- type: entity
+  name: "vinyl disk: sec force forward"
+  id: VinylFullForceForward
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/fullforceforward.ogg
+
+- type: entity
+  name: "vinyl disk: rough time"
+  id: VinylHardTime
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/hardtime.ogg
+
+- type: entity
+  name: "vinyl disk: accordion (remix)"
+  id: VinylAccordionRemix
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/irishaccordremix.ogg
+
+- type: entity
+  name: "vinyl disk: marching upstream two"
+  id: VinylMarchingUpstreamII
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/marchingupstreamtwo.ogg
+
+- type: entity
+  name: "vinyl disk: expert strategy"
+  id: VinylMasterPlan
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/masterplan.ogg
+
+- type: entity
+  name: "vinyl disk: sharpwit mind"
+  id: VinylRazormind
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/razormind.ogg
+
+- type: entity
+  name: "vinyl disk: space belt cries"
+  id: VinylSeafloorCries
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/seafloorcries.ogg
+
+- type: entity
+  name: "vinyl disk: space belt cries (remix)"
+  id: VinylSeafloorCriesRemix
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/seafloorcriesremix.ogg
+
+- type: entity
+  name: "vinyl disk: kudos"
+  id: VinylShoutout
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/shoutout.ogg
+
+- type: entity
+  name: "vinyl disk: a gauntlet"
+  id: VinylTheGauntlet
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/thegauntlet.ogg
+
+- type: entity
+  name: "vinyl disk: time gap"
+  id: VinylTimeWindow
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/timewindow.ogg
+
+- type: entity
+  name: "vinyl disk: where's the evac?"
+  id: VinylWheresTheVan
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/wheresthevan.ogg
+
+- type: entity
+  name: "vinyl disk: zuko the vicious cutthroat"
+  id: VinylZackTheRabidRipper
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/zackrabidripper.ogg
+
+- type: entity
+  name: "vinyl disk: zuko the vicious cutthroat (remix)"
+  id: VinylZackTheRabidRipperRemix
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/zackrabidripperremix.ogg
+
+- type: entity
+  name: "vinyl disk: my all 2102"
+  id: VinylIWillGiveYouMyAll2017
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/myall2017.ogg
+
+- type: entity
+  name: "vinyl disk: greytide worldwide"
+  id: VinylGrayTideSong
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/the_gray_tide_song.ogg
+
+- type: entity
+  name: "vinyl disk: burning woman"
+  id: VinylFireWoman
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: orange-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/firewoman.ogg
+
+- type: entity
+  name: "vinyl disk: virus alert"
+  id: VinylVirusAlert
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: orange-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/virusalert.ogg
+
+- type: entity
+  name: "vinyl disk: sue you (outdated)"
+  id: VinylSueYa
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: orange-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/sueya.ogg
+
+- type: entity
+  name: "vinyl disk: un-gravitify"
+  id: VinylUnGravitify
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/ungravitify.ogg
+
+- type: entity
+  name: "vinyl disk: we bring the boom!"
+  id: VinylWeBringTheBoom
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/webringtheboom.ogg
+
+- type: entity
+  name: "vinyl disk: try to be stupid"
+  id: VinylDareToBeStupid
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: purple-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/daretobestupid.ogg
+
+- type: entity
+  name: "vinyl disk: tider (store)"
+  id: VinylHardwareStore
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: orange-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/hardwarestore.ogg
+
+- type: entity
+  name: "vinyl disk: flip flop"
+  id: VinylFlipFlopFloop
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: pizza-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/flipflopfloop.ogg
+
+- type: entity
+  name: "vinyl disk: it's going down"
+  id: VinylItsGoingDown
+  parent: BaseVinylDisk
+  abstract: false
+  components:
+  - type: Sprite
+    state: blue-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Goobstation/Music/itsgoingdownnow.ogg
+
 # Sleeves
 
 - type: entity
@@ -1394,7 +2426,7 @@
     state: newnanoyork-vinyl-sleeve
 
 - type: entity
-  name: JD tider vinyl sleeve
+  name: DJ tider vinyl sleeve
   description: DJ tider a galactic sensation, his galactic tour lists Sol and alpha centauri as stops.
   id: VinylSleeveDJTider
   parent: BaseVinylSleeve

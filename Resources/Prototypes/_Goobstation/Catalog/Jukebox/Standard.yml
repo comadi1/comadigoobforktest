@@ -233,3 +233,459 @@
   name: deerdestroyer - Chudshift
   path:
     path: /Audio/Lobby/CHUDSHIFT.ogg
+
+- type: jukebox
+  id: UltimatumLyrical
+  name: PilotRedSun - Grinch's Ultimatum
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/ultimatum_lyrical.ogg
+
+- type: jukebox
+  id: AssUltimatumLyrical
+  name: Grug Caveman - Assistant's Ultimatum
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/assistant_ultimatum.ogg
+
+- type: jukebox
+  id: EllenStillAlive
+  name: Ellen McClain - Still Alive
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/StillAliveEllen.ogg
+
+- type: jukebox
+  id: JohnnyStillAlive
+  name: Johnathan Coulton - Still Alive
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/StillAlive.ogg
+
+- type: jukebox
+  id: JohnnyYouGone
+  name: Johnathan Coulton - Want You Gone
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/WantYouGone.ogg
+
+- type: jukebox
+  id: EllenYouGone
+  name: Ellen McClain - Want You Gone
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/WantYouGoneEllen.ogg
+
+- type: jukebox
+  id: tearoveil
+  name: Bolgarich - Tear of Veil
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/tearofveil.ogg
+
+- type: jukebox
+  id: hierophantmusic1
+  name: Hierophant
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/hierophant.ogg
+
+- type: jukebox
+  id: hierophantmusic2
+  name: Hierophant BGM
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/hiero_bgm.ogg
+
+- type: jukebox
+  id: bdm_bossy
+  name: BDM Boss
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/bdm_boss.ogg
+
+- type: jukebox
+  id: bubblegummusic
+  name: Bubblegum
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/bubblegum.ogg
+
+- type: jukebox
+  id: minibossfightmusic
+  name: Miniboss Fight
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/miniboss_fight.ogg
+
+- type: jukebox
+  id: parabellummusic
+  name: Parabellum
+  path:
+    path: /Audio/_Lavaland/Mobs/Bosses/Parabellum.ogg
+
+- type: jukebox
+  id: anewdawnmusic
+  name: Sheepmagination - A New Dawn
+  path:
+    path: /Audio/_DV/CosmicCult/a_new_dawn.ogg
+
+- type: jukebox
+  id: itspizzatimes
+  name: Mr. Sauceman - It's Pizza Time!
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/ITS_PIZZA.ogg
+
+- type: jukebox
+  id: itspittatimes
+  name: PhilosophicalRaccoon - It's Pitta!
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/its_pitta.ogg
+
+- type: jukebox
+  id: subwaysofyourmindmusic
+  name: FEX - Subways of Your Mind Video
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/mindwaysvid.ogg
+
+- type: jukebox
+  id: subwaysofyourmindmix
+  name: FEX - Subways of Your Mind
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/mindways.ogg
+
+- type: jukebox
+  id: subwaysofyourmindmid
+  name: FEX - Subways of Your Mind Midi
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/mindwaysmidi.ogg
+
+- type: jukebox
+  id: DefLeppardPhoto
+  name: Tommy Frankfort - Def Leppard Photograph
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/DefLeppardPhotograph.ogg
+
+- type: jukebox
+  id: PrimusOldGrizz
+  name: Primus - The Ol' Grizz
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/the_old_grizz.ogg
+
+- type: jukebox
+  id: GoingStationMusic
+  name: Canned Heat - Going Up The Country
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/going_station.ogg
+
+- type: jukebox
+  id: MoonSonataMusic
+  name: Beethoven - Moonlight Sonata
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/moonlight_sonata.ogg
+
+- type: jukebox
+  id: FurEliseMusic
+  name: Beethoven - Für Elise
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/fur_elise.ogg
+
+- type: jukebox
+  id: KommSusserMusic
+  name: Evangelion - Komm, süsser Tod
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/komm_susser_tod.ogg
+
+- type: jukebox
+  id: WeGotHostilesMusic
+  name: Black Mesa - We've Got Hostiles
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/we_got_hostiles.ogg
+
+- type: jukebox
+  id: WeGotHostilesRemix
+  name: Morch Kovalski - We've Got Hostiles Remix
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/we_got_hostiles_remix.ogg
+
+- type: jukebox
+  id: ForgetFreemanMusic
+  name: Black Mesa - Forget About Freeman
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/forget_freeman.ogg
+
+- type: jukebox
+  id: ForgetFreemanRemix
+  name: Morch Kovalski - Forget About Freeman Remix
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/forget_freeman_remix.ogg
+
+- type: jukebox
+  id: AmberEyesMusic
+  name: Daevar - Amber Eyes
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/amber_eyes.ogg
+
+- type: jukebox
+  id: CatchMeMusic
+  name: Catch Me If You Can
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/catch_me.ogg
+
+- type: jukebox
+  id: DreamsAbsoluteMusic
+  name: Dreams of an Absolution Remix
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/dream_absolute.ogg
+
+- type: jukebox
+  id: MainPenisMusic
+  name: VvvvvaVvvvvvr - Main Theme Penis
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/main_penis.ogg
+
+- type: jukebox
+  id: MainLarpMusic
+  name: VvvvvaVvvvvvr - Main Larp Penis
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/main_larp.ogg
+
+- type: jukebox
+  id: LarpingRoomMusic
+  name: The Larping Tombstone - Larping the Rooms
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/room_larp.ogg
+
+- type: jukebox
+  id: LoopingRoomMusic
+  name: rusino - Looping the Rooms
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/room_loop.ogg
+
+- type: jukebox
+  id: MericanIdiot
+  name: Green Day - American Idiot
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/american_idiot.ogg
+
+- type: jukebox
+  id: EvenflowMusic
+  name: Pearl Jam - Evenflow
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/eventide.ogg
+
+- type: jukebox
+  id: WhoCouldMusic
+  name: Men at Work - Who Can It Be Now?
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/whocould.ogg
+
+- type: jukebox
+  id: DownUnderMusic
+  name: Men at Work - Down Under
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/landunder.ogg
+
+- type: jukebox
+  id: MyHeroMusic
+  name: Foo Fighters - My Hero
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/myhero.ogg
+
+- type: jukebox
+  id: EverlongMusic
+  name: Foo Fighters - Everlong
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/everlong.ogg
+
+- type: jukebox
+  id: FreeBirdMusic
+  name: Lynyrd Skynyrd - Free Bird
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/freebird.ogg
+
+- type: jukebox
+  id: KickstartMusic
+  name: Mötley Crüe - Kickstart My Heart
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/heartstart.ogg
+
+- type: jukebox
+  id: FLESHWORLDMUSIC
+  name: HEALTH - FLESH WORLD (UK)
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/flesh_world.ogg
+
+- type: jukebox
+  id: DARKENOUGHMUSIC
+  name: HEALTH - DARK ENOUGH
+  path:
+    path: /Audio/_Goobstation/RadioStation/music/goonstation/dark_enough.ogg
+
+- type: jukebox
+  id: ALISYNDICATE
+  name: Barotrauma - Alien Syndicate
+  path:
+    path: /Audio/_Goobstation/Music/aliensyndicate.ogg
+
+- type: jukebox
+  id: ALISYNDICATEREMIX
+  name: Barotrauma - Alien Syndicate Remix
+  path:
+    path: /Audio/_Goobstation/Music/aliensyndicateremix.ogg
+
+- type: jukebox
+  id: SYSTEMATICCHAOS
+  name: Barotrauma - All But Systematic Chaos
+  path:
+    path: /Audio/_Goobstation/Music/allsystematicchaos.ogg
+
+- type: jukebox
+  id: WHALEBALLAD
+  name: Barotrauma - Ballad For Whales
+  path:
+    path: /Audio/_Goobstation/Music/balladforwhales.ogg
+
+- type: jukebox
+  id: EXTRABROADCAST
+  name: Barotrauma - Extraterrestial Broadcast
+  path:
+    path: /Audio/_Goobstation/Music/extraterrestialbroadcast.ogg
+
+- type: jukebox
+  id: IRISHACCORDIAN
+  name: Barotrauma - Irish Accordion Remix
+  path:
+    path: /Audio/_Goobstation/Music/irishaccordremix.ogg
+
+- type: jukebox
+  id: MARCHINGUPSTREAM
+  name: Barotrauma - Marching Upstream II
+  path:
+    path: /Audio/_Goobstation/Music/marchingupstreamtwo.ogg
+
+- type: jukebox
+  id: SEAFLOORCRY
+  name: Barotrauma - Sea Floor Cries
+  path:
+    path: /Audio/_Goobstation/Music/seafloorcries.ogg
+
+- type: jukebox
+  id: SEAFLOORCRYREMIX
+  name: Barotrauma - Sea Floor Cries Remix
+  path:
+    path: /Audio/_Goobstation/Music/seafloorcriesremix.ogg
+
+- type: jukebox
+  id: RIPPERZACK
+  name: Barotrauma - Zack The Rabid Ripper
+  path:
+    path: /Audio/_Goobstation/Music/zackrabidripper.ogg
+
+- type: jukebox
+  id: RIPPERZACKREMIX
+  name: Barotrauma - Zack The Rabid Ripper Remix
+  path:
+    path: /Audio/_Goobstation/Music/zackrabidripperremix.ogg
+
+- type: jukebox
+  id: BREACH2015
+  name: PAYDAY 2 - Breach 2015
+  path:
+    path: /Audio/_Goobstation/Music/breach2015.ogg
+
+- type: jukebox
+  id: CLEANGETAWAYPAYDAY
+  name: PAYDAY 2 - Clean Getaway
+  path:
+    path: /Audio/_Goobstation/Music/cleangetaway.ogg
+
+- type: jukebox
+  id: CRIMEWAVE2015
+  name: PAYDAY 2 - Crime Wave 2015
+  path:
+    path: /Audio/_Goobstation/Music/crimewave2015.ogg
+
+- type: jukebox
+  id: FULLFORCEFORWARDPAYDAY
+  name: PAYDAY 2 - Full Force Forward
+  path:
+    path: /Audio/_Goobstation/Music/fullforceforward.ogg
+
+- type: jukebox
+  id: HARDTIMEPAYDAY
+  name: PAYDAY 2 - Hard Time
+  path:
+    path: /Audio/_Goobstation/Music/hardtime.ogg
+
+- type: jukebox
+  id: MASTERPLANPAYDAY
+  name: PAYDAY 2 - Master Plan
+  path:
+    path: /Audio/_Goobstation/Music/masterplan.ogg
+
+- type: jukebox
+  id: RAZORMINDPAYDAY
+  name: PAYDAY 2 - Razormind
+  path:
+    path: /Audio/_Goobstation/Music/razormind.ogg
+
+- type: jukebox
+  id: SHOUTOUTPAYDAY
+  name: PAYDAY 2 - Shoutout
+  path:
+    path: /Audio/_Goobstation/Music/shoutout.ogg
+
+- type: jukebox
+  id: THEGAUNTLETPAYDAY
+  name: PAYDAY 2 - The Gauntlet
+  path:
+    path: /Audio/_Goobstation/Music/thegauntlet.ogg
+
+- type: jukebox
+  id: TIMEWINDOWPAYDAY
+  name: PAYDAY 2 - Time Window
+  path:
+    path: /Audio/_Goobstation/Music/timewindow.ogg
+
+- type: jukebox
+  id: WHERESTHEVANPAYDAY
+  name: PAYDAY 2 - Where's the van?!
+  path:
+    path: /Audio/_Goobstation/Music/wheresthevan.ogg
+
+- type: jukebox
+  id: IWILLGIVEYOUMYALL2017PAYDAY
+  name: Simon Viklund - I Will Give You My All 2017
+  path:
+    path: /Audio/_Goobstation/Music/myall2017.ogg
+
+- type: jukebox
+  id: FIREWOMANCRUSH
+  name: Crush 40 - Fire Woman
+  path:
+    path: /Audio/_Goobstation/Music/firewoman.ogg
+
+- type: jukebox
+  id: VIRUSALERTWEIRDAL
+  name: Weird Al Yankovic - Virus Alert
+  path:
+    path: /Audio/_Goobstation/Music/virusalert.ogg
+
+- type: jukebox
+  id: SUEYAWEIRDAL
+  name: Weird Al Yankovic - I'll Sue Ya
+  path:
+    path: /Audio/_Goobstation/Music/sueya.ogg
+
+- type: jukebox
+  id: UNGRAVITIFYCRUSH
+  name: Crush 40 - Un-Gravitify
+  path:
+    path: /Audio/_Goobstation/Music/ungravitify.ogg
+
+- type: jukebox
+  id: DARETOBESTUPIDWEIRDAL
+  name: Weird Al Yankovic - Dare to Be Stupid
+  path:
+    path: /Audio/_Goobstation/Music/daretobestupid.ogg
+
+- type: jukebox
+  id: HARDWARESTOREWEIRDAL
+  name: Weird Al Yankovic - Hardware Store
+  path:
+    path: /Audio/_Goobstation/Music/hardwarestore.ogg
+
+- type: jukebox
+  id: ITSGOINGDOWNNOWPERSONA
+  name: Persona 3 Reload - It's Going Down Now
+  path:
+    path: /Audio/_Goobstation/Music/itsgoingdownnow.ogg

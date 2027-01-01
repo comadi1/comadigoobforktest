@@ -30,6 +30,8 @@
     - Shadowkin
     - Hydrakin # Monolith/Obelisk
     - Synth # Goob - Afterlight
+    - Gastropoid # Goob - Macrocosm
+    - Scurret
 
 - type: guideEntry
   id: Arachnid
@@ -126,3 +128,13 @@
   id: Hydrakin
   name: species-name-hydrakin
   text: "/ServerInfo/Guidebook/Mobs/Hydrakin.xml"
+
+- type: guideEntry
+  id: Gastropoid
+  name: species-name-gastropoid
+  text: "/ServerInfo/Guidebook/Mobs/Gastropoid.xml"
+
+- type: guideEntry
+  id: Scurret
+  name: species-name-scurret
+  text: "/ServerInfo/Guidebook/Mobs/Scurret.xml"

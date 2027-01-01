@@ -1,0 +1,12 @@
+- type: entity
+  parent: BaseAction
+  id: ActionGastropoidTrail
+  name: Slimy (Toggle)
+  description: Secretes a trail of space lube and slime behind you at the cost of hunger.
+  components:
+  - type: Action
+    useDelay: 1
+    icon: { sprite: Mobs/Animals/snail.rsi, state: dead }
+    toggleable: true
+  - type: InstantAction
+    event: !type:GastropoidTrailActionEvent

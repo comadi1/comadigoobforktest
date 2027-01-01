@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: localizedDataset
+  id: NamesGastropoidFirst
+  values:
+    prefix: names-gastropoid-first-dataset-
+    count: 14
+
+- type: localizedDataset
+  id: NamesGastropoidLast
+  values:
+    prefix: names-gastropoid-last-dataset-
+    count: 12

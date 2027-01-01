@@ -1,0 +1,91 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: entity
+  id: PartGastropoid
+  parent: BasePart
+  name: "Gastropoid body part"
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Mobs/Species/Gastropoid/parts.rsi
+  - type: Icon
+    sprite: _Goobstation/Mobs/Species/Gastropoid/parts.rsi
+  - type: BodyPart
+    species: Gastropoid
+  - type: Damageable
+    damageModifierSet: Gastropoid
+
+- type: entity
+  id: ChestGastropoid
+  name: Gastropoid chest
+  parent: [BaseChest, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: GroinGastropoid
+  name: Gastropoid groin
+  parent: [BaseGroin, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: HeadGastropoid
+  name: Gastropoid head
+  parent: [BaseHead, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: LeftArmGastropoid
+  name: left Gastropoid arm
+  parent: [BaseLeftArm, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: RightArmGastropoid
+  name: right Gastropoid arm
+  parent: [BaseRightArm, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: LeftHandGastropoid
+  name: left Gastropoid hand
+  parent: [BaseLeftHand, PartGastropoid]
+
+- type: entity
+  id: RightHandGastropoid
+  name: right Gastropoid hand
+  parent: [BaseRightHand, PartGastropoid]
+
+- type: entity
+  id: LeftLegGastropoid
+  name: left Gastropoid leg
+  parent: [BaseLeftLeg, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: RightLegGastropoid
+  name: right Gastropoid leg
+  parent: [BaseRightLeg, PartGastropoid]
+  components:
+  - type: SurgeryTarget
+    anatomy: Organic
+
+- type: entity
+  id: LeftFootGastropoid
+  name: left Gastropoid foot
+  parent: [BaseLeftFoot, PartGastropoid]
+
+- type: entity
+  id: RightFootGastropoid
+  name: right Gastropoid foot
+  parent: [BaseRightFoot, PartGastropoid]

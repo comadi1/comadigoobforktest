@@ -43,3 +43,6 @@ job-description-radiohost = Host the stations local radio station, play vinyls, 
 job-description-virologist = Study spreading viruses, produce cures for ailing crewmembers, experiment in creating beneficial viruses. Make sure pandemics don't spread.
 
 job-description-surgeon = Set bones, dig out shrapnel, replace organs and put severed limbs back on. Keep your tools sterile and your patients asleep.
+
+# Future
+job-description-future = Capture and destroy or fix anomalies in the timeline, extremely malicious things, or extremely incompetent things of history. Maintain that the timeline remains intact at all costs. These are YOUR goals.

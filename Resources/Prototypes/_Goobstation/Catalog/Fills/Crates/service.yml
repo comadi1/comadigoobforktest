@@ -132,6 +132,10 @@
       weight: 0.1
     - id: CdDiskXgOnboarding4
       weight: 0.1
+    - id: CdDiskJoel
+      weight: 0.1
+    - id: CdDiskArnoldsOld
+      weight: 0.2
 
 - type: entityTable
   id: RandomVinylDisk
@@ -323,6 +327,178 @@
       weight: 0.1
     - id: VinylDiskCoreOfPoo
       weight: 0.1
+    - id: VinylDiskPezza
+      weight: 0.5
+    - id: VinylDiskPitta
+      weight: 0.5
+    - id: VinylDiskShitVerity
+      weight: 0.3
+    - id: VinylDiskDire
+      weight: 0.6
+    - id: VinylDiskCharlemagne
+      weight: 0.6
+    - id: VinylDiskAmerica
+      weight: 0.5
+    - id: VinylDiskOzzie
+      weight: 0.5
+    - id: VinylDiskPeg
+      weight: 0.5
+    - id: VinylDiskFoolSay
+      weight: 0.5
+    - id: VinylDiskUltimatum
+      weight: 0.6
+    - id: VinylDiskUltimatumLyrics
+      weight: 0.5
+    - id: VinylDiskAssistUltimatum
+      weight: 0.7
+    - id: VinylDiskElecTrain
+      weight: 0.5
+    - id: VinylDiskNotFunny
+      weight: 0.4
+    - id: VinylDiskNotRevol
+      weight: 0.4
+    - id: VinylDiskCarlFacts
+      weight: 0.2
+    - id: VinylDiskCarp
+      weight: 0.2
+    - id: VinylMorning
+      weight: 0.4
+    - id: VinylStillAliveEllen
+      weight: 1.0
+    - id: VinylStillAliveJohn
+      weight: 0.8
+    - id: VinylGoneEllen
+      weight: 1.0
+    - id: VinylMindways
+      weight: 0.2
+    - id: VinylMindwaysVid
+      weight: 0.1
+    - id: VinylMindwaysMid
+      weight: 0.5
+    - id: VinylDefLep
+      weight: 0.5
+    - id: VinylHammy
+      weight: 0.3
+    - id: VinylPrimusGrizz
+      weight: 0.5
+    - id: VinylGoingStation
+      weight: 0.6
+    - id: VinylMoonSonat
+      weight: 0.7
+    - id: VinylFurEliseM
+      weight: 1.0
+    - id: VinylKommSusser
+      weight: 0.7
+    - id: VinylGotHostiles
+      weight: 0.5
+    - id: VinylGotHostilesRemix
+      weight: 0.4
+    - id: VinylForgetFreeman
+      weight: 0.5
+    - id: VinylForgetFreemanRemix
+      weight: 0.4
+    - id: VinylAmberEyes
+      weight: 0.5
+    - id: VinylLarpRoom
+      weight: 0.2
+    - id: VinylLoopRoom
+      weight: 0.2
+    - id: VinylMainPenis
+      weight: 0.1
+    - id: VinylMainLarp
+      weight: 0.1
+    - id: VinylCatchMe
+      weight: 0.4
+    - id: VinylDreamAbsol
+      weight: 0.4
+    - id: VinylNanoIdiot
+      weight: 0.7
+    - id: VinylEventide
+      weight: 0.9
+    - id: VinylWhoCould
+      weight: 0.8
+    - id: VinylLandUnder
+      weight: 0.9
+    - id: VinylMyHero
+      weight: 0.7
+    - id: VinylKickstart
+      weight: 0.9
+    - id: VinylFreeBird
+      weight: 0.6
+    - id: VinylFLESHWORLD
+      weight: 0.5
+    - id: VinylDARKENOUGH
+      weight: 0.5
+    - id: VinylAlienSyndie
+      weight: 0.4
+    - id: VinylAlienSyndieRemix
+      weight: 0.4
+    - id: VinylSystematicChaos
+      weight: 0.4
+    - id: VinylAndNowWeRun
+      weight: 0.4
+    - id: VinylBalladForWhales
+      weight: 0.4
+    - id: VinylBreach2015
+      weight: 0.4
+    - id: VinylCleanGetaway
+      weight: 0.4
+    - id: VinylCrimeWave2015
+      weight: 0.4
+    - id: VinylExtraBroadcast
+      weight: 0.4
+    - id: VinylFullForceForward
+      weight: 0.4
+    - id: VinylHardTime
+      weight: 0.4
+    - id: VinylAccordionRemix
+      weight: 0.4
+    - id: VinylMarchingUpstreamII
+      weight: 0.4
+    - id: VinylMasterPlan
+      weight: 0.4
+    - id: VinylRazormind
+      weight: 0.4
+    - id: VinylSeafloorCries
+      weight: 0.4
+    - id: VinylSeafloorCriesRemix
+      weight: 0.4
+    - id: VinylShoutout
+      weight: 0.4
+    - id: VinylTheGauntlet
+      weight: 0.4
+    - id: VinylTimeWindow
+      weight: 0.4
+    - id: VinylWheresTheVan
+      weight: 0.4
+    - id: VinylZackTheRabidRipper
+      weight: 0.4
+    - id: VinylZackTheRabidRipperRemix
+      weight: 0.4
+    - id: VinylIWillGiveYouMyAll2017
+      weight: 0.4
+    - id: VinylGrayTideSong
+      weight: 0.2
+    - id: VinylFireWoman
+      weight: 0.5
+    - id: VinylVirusAlert
+      weight: 0.5
+    - id: VinylSueYa
+      weight: 0.5
+    - id: VinylFireWoman
+      weight: 0.5
+    - id: VinylUnGravitify
+      weight: 0.5
+    - id: VinylWeBringTheBoom
+      weight: 0.3
+    - id: VinylDareToBeStupid
+      weight: 0.7
+    - id: VinylHardwareStore
+      weight: 0.5
+    - id: VinylFlipFlopFloop
+      weight: 0.3
+    - id: VinylItsGoingDown
+      weight: 0.4
 
 - type: entityTable
   id: RandomVinylSleeve
