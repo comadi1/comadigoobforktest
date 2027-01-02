@@ -20,17 +20,17 @@
       bin-container: !type:Container
   - type: EmitSoundOnPickup
     sound:
-      path: /Audio/_Goobstation/Items/handling/cardboardbox_pickup.ogg
+      path: /Audio/_Goobstation/Items/Handling/cardboardbox_pickup.ogg
       params:
         volume: -3
   - type: EmitSoundOnDrop
     sound:
-      path: /Audio/_Goobstation/Items/handling/cardboardbox_drop.ogg
+      path: /Audio/_Goobstation/Items/Handling/cardboardbox_drop.ogg
       params:
         volume: -3
   - type: EmitSoundOnLand
     sound:
-      path: /Audio/_Goobstation/Items/handling/cardboardbox_drop.ogg
+      path: /Audio/_Goobstation/Items/Handling/cardboardbox_drop.ogg
       params:
         volume: -3
   - type: StaticPrice

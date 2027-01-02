@@ -26,7 +26,7 @@ public sealed partial class MetalPanelHatch : Control
 
     private static readonly SoundSpecifier RatchetSound = new SoundPathSpecifier("/Audio/Items/ratchet.ogg");
     private static readonly SoundSpecifier LandSound = new SoundPathSpecifier("/Audio/Effects/metal_slam2.ogg");
-    private static readonly SoundSpecifier PeelSound = new SoundPathSpecifier("/Audio/_Goobstation/Items/handling/paper_pickup.ogg");
+    private static readonly SoundSpecifier PeelSound = new SoundPathSpecifier("/Audio/_Goobstation/Items/Handling/paper_pickup.ogg");
     private static readonly SoundSpecifier TearSound = new SoundPathSpecifier("/Audio/Effects/unwrap.ogg");
     private static readonly SoundSpecifier WindSound = new SoundPathSpecifier("/Audio/Effects/space_wind.ogg");
 

@@ -6,13 +6,13 @@
   components:
   - type: EmitSoundOnPickup
     sound:
-      path: /Audio/_Goobstation/Items/handling/accessory_pickup.ogg
+      path: /Audio/_Goobstation/Items/Handling/accessory_pickup.ogg
   - type: EmitSoundOnDrop
     sound:
-      path: /Audio/_Goobstation/Items/handling/accessory_drop.ogg
+      path: /Audio/_Goobstation/Items/Handling/accessory_drop.ogg
   - type: EmitSoundOnLand
     sound:
-      path: /Audio/_Goobstation/Items/handling/accessory_drop.ogg
+      path: /Audio/_Goobstation/Items/Handling/accessory_drop.ogg
   - type: Sprite
     sprite: _Goobstation/Clothing/Neck/Medals/mimemedal.rsi
   - type: Clothing

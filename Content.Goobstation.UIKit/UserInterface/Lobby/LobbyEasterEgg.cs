@@ -28,7 +28,7 @@ public sealed partial class LobbyEasterEgg : LayoutContainer
     private static readonly Vector2 WrenchHotspot = new(7, 7);
     private static readonly SoundSpecifier OpenSound = new SoundPathSpecifier("/Audio/Effects/closetopen.ogg");
     private static readonly SoundSpecifier CloseSound = new SoundPathSpecifier("/Audio/Effects/closetclose.ogg");
-    private static readonly SoundSpecifier PickupSound = new SoundPathSpecifier("/Audio/_Goobstation/Items/handling/wrench_pickup.ogg");
+    private static readonly SoundSpecifier PickupSound = new SoundPathSpecifier("/Audio/_Goobstation/Items/Handling/wrench_pickup.ogg");
     private static readonly SoundSpecifier DropSound = new SoundPathSpecifier("/Audio/Items/wrench_drop.ogg");
 
     private readonly Texture _drawerTexture;
