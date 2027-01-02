@@ -28362,3 +28362,26 @@ Entries:
       message: Blood volume now depends on your character's size and weight
   id: 3116
   time: '2027-01-01T20:50:31.0000000+00:00'
+- author: Durk
+  changes:
+    - type: Tweak
+      message: >-
+        New visuals should be significantly less GPU intensive, try different
+        graphics levels and stuff if you were lagging before u might be able to
+        set them higher, should be better.... i hope
+  id: 3117
+  time: '2027-01-02T00:42:24.0000000+00:00'
+- author: bobbble
+  changes:
+    - type: Add
+      message: >-
+        Anomalocarids are here from Impstation, they swam a long way to get
+        here, be nice!
+  id: 3118
+  time: '2027-01-02T00:43:02.0000000+00:00'
+- author: TurboTrackerss14
+  changes:
+    - type: Tweak
+      message: Damaged plating is no longer slippery
+  id: 3119
+  time: '2027-01-02T00:47:21.0000000+00:00'
